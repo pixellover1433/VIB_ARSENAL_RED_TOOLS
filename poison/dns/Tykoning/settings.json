@@ -1,0 +1,17 @@
+{
+  "OriginalDnsServer": "8.8.8.8",
+  "UpdateSettingsAfter": 5,
+  "Records": [
+    {
+      "HostName": "example.com",
+      "ListIP": ["192.168.8.159"]
+    },
+    {
+      "HostName": "update.ultraviewer.net",
+      "ListIP": ["192.168.8.159"]
+    }
+	
+  ],
+  "Deny": [],
+  "Allow": []
+}

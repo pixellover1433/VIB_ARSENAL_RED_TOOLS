@@ -1,0 +1,2 @@
+update.ultraviewer.net 10.10.7.108
+hotpot.gooogle.com 10.10.7.108

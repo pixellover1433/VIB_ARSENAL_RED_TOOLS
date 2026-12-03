@@ -1,0 +1,19 @@
+serverAddr = "36.50.134.146"
+serverPort = 443
+
+user = "company-a1"
+
+auth.method = "token"
+auth.token = "6530903a9b40b7e2f6b5891c18390ef27c14aec6d9fc3923d6c12bf1911e3610"
+
+[[visitors]]
+name = "egress-socks-visitor"
+type = "stcp"
+
+serverUser = "egress-b"
+serverName = "egress-socks"
+
+secretKey = "6530903a9b40b7e2f6b5891c18390ef27c14aec6d9fc3923d6c12bf1911e3610"
+
+bindAddr = "0.0.0.0"
+bindPort = 1080

@@ -1,0 +1,12 @@
+{
+  "OriginalDnsServer": "8.8.8.8",
+  "UpdateSettingsAfter": 30,
+  "Records": [
+	{
+      "HostName": "hotpot.gooogle.com",
+      "ListIP": ["10.10.7.108"]
+    }
+  ],
+  "Deny": [],
+  "Allow": []
+}
